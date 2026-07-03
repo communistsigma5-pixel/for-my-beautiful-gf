@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #fffdfa);
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 450px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(255, 93, 158, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+h1, h2 {
+    color: #d1417a;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+button {
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 25px;
+    background: #ff5d9e;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 5px 15px rgba(255, 93, 158, 0.3);
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #e04485;
+}
+
+.hide {
+    display: none !important;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Floating Elements Styling */
+.hearts span {
+    position: fixed;
+    bottom: -50px;
+    animation: floatUp 6s linear forwards;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+#passwordScreen {
+    position: fixed;
+    inset: 0;
+    background: #ffdce9;
+    display: grid;
+    place-items: center;
+    z-index: 9999;
+}
+
+#passwordScreen input {
+    padding: 12px;
+    width: 80%;
+    max-width: 250px;
+    border: 2px solid #ffbcda;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 1rem;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+#passwordScreen input:focus {
+    border-color: #ff5d9e;
+}
+
+#error {
+    color: #e63946;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Fade in animation */
+.fade-in {
+    animation: fadeInEffect 0.6s ease-out forwards;
+}
+
+@keyframes fadeInEffect {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A Message for Malak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Password Screen -->
+    <div id='passwordScreen'>
+        <div class='card fade-in'>
+            <h2>💌 Private Message for Malak</h2>
+            <p>Please enter the password</p>
+            <input id='password' type='password' placeholder="Type here...">
+            <button onclick='checkPassword()'>Unlock</button>
+            <p id='error'></p>
+        </div>
+    </div>
+
+    <!-- Overlay Screen -->
+    <div id="overlay">
+        <div class="card fade-in">
+            <h1>💌 A Special Message for Malak</h1>
+            <p>Please read it until the very end... 🤍</p>
+            <button onclick="start()">Open Message</button>
+        </div>
+    </div>
+
+    <!-- Floating Hearts Container -->
+    <div class="hearts"></div>
+
+    <!-- Main Content -->
+    <main id="main" class="hide">
+        <section class='card fade-in'>
+            <h2>Dear Malak...</h2>
+            <p id='text'></p>
+            <button id="continueBtn" onclick='showQ()'>Continue</button>
+            
+            <div id='q' class='hide'>
+                <p>Will you forgive me? 🥺</p>
+                <div class="btn-group">
+                    <button onclick='endMsg()'>Yes ❤️</button>
+                    <button id='no'>No</button>
+                </div>
+            </div>
+            
+            <div id='end' class='hide'>
+                <h2>Thank You 🤍</h2>
+                <p>I am sorry from the bottom of my heart. I really hope I was able to show you how much you mean to me.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
